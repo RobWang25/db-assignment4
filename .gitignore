@@ -7,3 +7,4 @@ pytest.ini
 .pytest_cache/
 .coverage
 htmlcov/
+app/__pycache__/
